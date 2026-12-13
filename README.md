@@ -10,6 +10,6 @@
 
 - [osu-lab](https://github.com/jamesliuai/osu-lab) · PPO agent that plays osu! from pixels, on a custom simulator running ~9,000 decisions/sec on one GPU. Preregistered study: 8× more map variety cut mistakes on unseen maps by ~53%. [Watch it play](https://jamesliuai.github.io/osu-lab/)
 - [Marketing Hub](https://github.com/jamesliuai/marketing-hub) · posters and live event graphics for AGI Summit 2026, built at GPT DAO
-- [Anki](https://github.com/ankitects/anki/pull/5241) · bug fix merged in 26.09 · [T3 Code](https://github.com/pingdotgg/t3code/pull/55262) · MCP server fix merged into `main`
+- [Anki](https://github.com/ankitects/anki/pull/5241) · bug fix merged in 26.09 · [T3 Code](https://github.com/pingdotgg/t3code/pull/55262) · MCP server bug fix merged
 
 [jamesliu.ai](https://jamesliu.ai)
